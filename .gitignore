@@ -11,7 +11,10 @@
 .svn/
 .swiftpm/
 migrate_working_dir/
-
+#plataformas
+ios/
+android/
+web/
 # IntelliJ related
 *.iml
 *.ipr
